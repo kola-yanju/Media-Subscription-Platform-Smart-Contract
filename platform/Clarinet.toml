@@ -1,0 +1,11 @@
+[project]
+name = "platform"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.subscription]
+path = "contracts/subscription.clar"
+depends_on = []
